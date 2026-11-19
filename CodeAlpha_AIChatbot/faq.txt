@@ -1,0 +1,75 @@
+# ==========================================================
+#  CodeBot knowledge base
+#  Format:
+#    [intent_name]
+#    topic: short title (optional - shown in help/suggestions)
+#    keywords: word, another word, a phrase
+#    answer: reply text (\n = new line, repeat 'answer:' for variants)
+#  Placeholders: {name} {time} {date} {topics}
+#  Edit this file to match your own FAQs - no code change needed.
+# ==========================================================
+
+[greeting]
+keywords: hi, hii, hello, hey, hola, namaste, good morning, good afternoon, good evening
+answer: Hello {name}! I'm CodeBot. How can I help you today?
+answer: Hi {name}! Ask me about the internship, tasks or Java. Type 'help' to see topics.
+answer: Hey {name}! Nice to see you. What would you like to know?
+
+[how_are_you]
+keywords: how are you, how r u, how do you do, how you doing, how is it going, whats up, what s up
+answer: I'm doing great, thanks for asking! How can I help you?
+
+[identity]
+keywords: who are you, what are you, your name, what is your name, are you a bot, are you human, introduce yourself, about you
+answer: I'm CodeBot, a rule-based chatbot written in Java for the CodeAlpha internship (Task 3). I match keywords in your message to intents and reply from a FAQ file. Type 'help' to see what I know.
+
+[help]
+keywords: help, what can you do, how can you help, options, menu, topics, commands, support
+answer: Here is what I can help with:\n{topics}\nJust type your question in your own words.
+
+[internship_info]
+topic: Internship
+keywords: internship, intern, codealpha, program, programme, apply, eligibility, duration, how long, domain
+answer: CodeAlpha runs virtual internship programs where you complete hands-on tasks in a chosen domain (for example Java Programming) and submit them as GitHub projects.\nFor exact eligibility, duration and certificate rules, please check the official CodeAlpha website or the instructions in your offer letter.
+
+[tasks]
+topic: Internship tasks
+keywords: task, assignment, what should i build, what to build, task list, internship task, how many task
+answer: The Java Programming internship tasks covered in this project:\n1. Student Grade Tracker\n2. Stock Trading Platform\n3. AI Chatbot\nEach task goes in its own GitHub repository, for example CodeAlpha_StudentGradeTracker.
+
+[submission]
+topic: Submit your work
+keywords: submit, submission, how to submit, github, git, repository, repo, push, upload, readme, commit
+answer: To submit a task:\n1. Create a GitHub repo named CodeAlpha_<TaskName>.\n2. Add your source code and a README.md with a setup guide.\n3. Run: git init, git add ., git commit, git push.\n4. Share the repo link the way your internship instructions say.
+
+[oop]
+topic: OOP concepts
+keywords: oop, object oriented, class, object, inheritance, polymorphism, encapsulation, abstraction
+answer: OOP (Object-Oriented Programming) is built on four ideas:\n- Encapsulation: bundle data and methods, hide details.\n- Inheritance: a class reuses another class's features.\n- Polymorphism: one interface, many behaviours.\n- Abstraction: expose only what is necessary.
+
+[java]
+topic: About Java
+keywords: java, jdk, jvm, jre, core java, java basics
+answer: Java is a popular, object-oriented programming language. You write code once, compile it to bytecode, and the JVM runs it on any platform. You need the JDK to compile (javac) and run (java) programs.
+
+[datetime]
+topic: Date and time
+keywords: time, date, today, what day, clock, current time
+answer: It is {time} on {date}.
+
+[joke]
+topic: Tell a joke
+keywords: joke, funny, make me laugh, laugh
+answer: Why do Java developers wear glasses? Because they don't C#!
+answer: There are 10 types of people: those who understand binary and those who don't.
+answer: A SQL query walks into a bar, walks up to two tables and asks: "Can I join you?"
+
+[thanks]
+keywords: thanks, thank you, thx, thank, appreciate
+answer: You're welcome! Anything else I can help with?
+answer: Happy to help! Ask me anything else.
+
+[goodbye]
+keywords: bye, goodbye, good bye, see you, see you later, take care, exit, quit, cya
+answer: Goodbye! Good luck with your internship tasks.
+answer: See you later! Keep coding.
