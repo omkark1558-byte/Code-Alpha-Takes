@@ -207,6 +207,6 @@ Add the block to `faq.txt` and restart. Keywords shorter than five letters requi
 ## Author
 
 **<Your Name>**
-GitHub: [@your-username](https://github.com/omkark1558-byte/) | LinkedIn: [your-profile](https://www.linkedin.com/in/omkarkale2004/) | Email: omkark1558@gmail.com
+GitHub: [@omkar-k](https://github.com/omkark1558-byte/) | LinkedIn: [Omkar Kale](https://www.linkedin.com/in/omkarkale2004/) | Email: omkark1558@gmail.com
 
 *Developed as part of the CodeAlpha Java Programming Internship.*
